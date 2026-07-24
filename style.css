@@ -1,0 +1,124 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Tahoma, Arial, sans-serif;
+    direction:rtl;
+    background-image:url("images/background.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:500px;
+    margin:40px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+h1{
+    background:#0d47a1;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin:-30px -30px 20px;
+    border-radius:20px 20px 0 0;
+    font-size:28px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#555;
+    margin-bottom:25px;
+}
+
+#branches h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+#branches button{
+    width:100%;
+    padding:18px;
+    margin:12px 0;
+    font-size:20px;
+    font-weight:bold;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#branches button:hover{
+    transform:scale(1.03);
+}
+
+#branches button:nth-child(2){
+    background:#1565c0;
+    color:#fff;
+}
+
+#branches button:nth-child(3){
+    background:#2e7d32;
+    color:#fff;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input,
+select{
+    width:100%;
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    box-sizing:border-box;
+    font-size:16px;
+}
+
+input:focus,
+select:focus{
+    border-color:#1565c0;
+    outline:none;
+    box-shadow:0 0 10px rgba(21,101,192,.3);
+}
+
+form button{
+    width:100%;
+    padding:15px;
+    background:#0d47a1;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    margin-top:20px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+form button:hover{
+    background:#1565c0;
+}
+
+.teacher-image{
+    width:100%;
+    max-width:300px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:18px;
+}
+
+#branches{
+    max-width:700px;
+    margin:auto;
+}
